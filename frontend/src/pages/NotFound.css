@@ -1,0 +1,64 @@
+/* ============================================
+   NotFound (404) Page Styles
+   ============================================ */
+
+.not-found {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3xl) 0 var(--space-2xl);
+}
+
+.not-found__card {
+  padding: var(--space-3xl) var(--space-2xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  text-align: center;
+  animation: slideUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.not-found__code {
+  font-size: clamp(4rem, 8vw, 7rem);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  opacity: 0.7;
+  animation: pulse 4s ease-in-out infinite;
+}
+
+.not-found__title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.not-found__message {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+  max-width: 380px;
+}
+
+.not-found__btn {
+  margin-top: var(--space-sm);
+  text-decoration: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .not-found {
+    padding: var(--space-xl) 0;
+  }
+
+  .not-found__card {
+    padding: var(--space-2xl) var(--space-lg);
+  }
+}
